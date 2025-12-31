@@ -1,16 +1,16 @@
-# a=5
+a=5;
 
-# b=6.6
-# c='k'a
-# n='aryan bote'
+b=6.6;
+c=12.5;
+n="aryan bote";
 
-# print(a)
-# print(type(a))
-# print(type(a),a,type(b),b,type(c),c,type(n),n)
+print(a)
+print(type(a))
+print(type(a),a,type(b),b,type(c),c,type(n),n)
 
-# print(a,b,c,n)
+print(a,b,c,n)
 
-# print(type(n))
+print(type(n))
 
 #1. Arithmetic opertor
 
